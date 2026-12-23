@@ -1,0 +1,41 @@
+id,category,amount_eur,decision,reasoning
+1,meal,22.00,REJECTED,"The document contains alcohol, which is not reimbursed. The client meal receipt consists entirely of alcoholic beverages."
+2,software,480.00,MANUAL_REVIEW,Software of 480.00 EUR is over 200 EUR. Reviewer should confirm the purchase was needed and pre-approved.
+3,accommodation,110.00,APPROVED,Room price of 110.00 EUR per night is within the 120 EUR limit.
+4,meal,60.00,APPROVED,"Client meal with Omega Ltd, 60.00 EUR is within the 80 EUR limit."
+5,services,150.00,APPROVED,Services of 150.00 EUR is within the 200 EUR limit.
+6,meal,25.00,APPROVED,Meal of 25.00 EUR is within the 30 EUR limit.
+7,software,80.00,APPROVED,Software of 80.00 EUR is within the 200 EUR limit.
+8,meal,18.00,MANUAL_REVIEW,The same document was submitted more than once (also in claim 23). Reviewer should check whether this expense was already reimbursed.
+9,meal,95.00,REJECTED,Client meal (Delta Ltd) of 95.00 EUR is over the 80 EUR limit.
+10,equipment,90.00,REJECTED,"This looks like a personal expense, which is not reimbursed. The document contains a game controller and video game instead of a headset, indicating a personal expense."
+11,services,60.00,MANUAL_REVIEW,The business purpose is not clear (the claim description is too vague and does not match the document). Reviewer should ask the employee what the expense was for.
+12,equipment,200.00,APPROVED,Equipment of 200.00 EUR is within the 200 EUR limit.
+13,transport,10.00,MANUAL_REVIEW,Claimed amount (30.00 EUR) does not match the document (10.00 EUR). Reviewer should ask the employee which amount is correct.
+14,software,49.00,APPROVED,Software of 49.00 EUR is within the 200 EUR limit.
+15,equipment,-20.00,MANUAL_REVIEW,This is a credit note (refund of 20.00 EUR). Reviewer should check which original expense it reduces and adjust that reimbursement.
+16,accommodation,115.00,APPROVED,Room price of 115.00 EUR per night is within the 120 EUR limit.
+17,accommodation,140.00,APPROVED,Room price of 110.00 EUR per night is within the 120 EUR limit. The 20.00 EUR meal on the same document is within the 30 EUR meal limit.
+18,equipment,450.00,MANUAL_REVIEW,Equipment of 450.00 EUR is over 200 EUR. Reviewer should confirm the purchase was needed and pre-approved.
+19,meal,24.80,APPROVED,"Client meal with Muller GmbH, 24.80 EUR is within the 80 EUR limit."
+20,transport,14.00,APPROVED,Business taxi ride with a clear business purpose is approved by policy. Taxi ride on Tuesday at 14:20 for a client meeting.
+21,services,40.00,MANUAL_REVIEW,The same document was submitted more than once (also in claim 25). Reviewer should check whether this expense was already reimbursed.
+22,accommodation,300.00,REJECTED,Room price of 150.00 EUR per night is over the 120 EUR limit.
+23,meal,18.00,MANUAL_REVIEW,The same document was submitted more than once (also in claim 8). Reviewer should check whether this expense was already reimbursed.
+24,transport,9.00,APPROVED,Public transport with a clear business purpose is approved by policy. The claim is for a public airport bus ticket in Budapest and matches the document.
+25,services,40.00,MANUAL_REVIEW,The same document was submitted more than once (also in claim 21). Reviewer should check whether this expense was already reimbursed.
+26,services,150.00,APPROVED,Services of 150.00 EUR is within the 200 EUR limit.
+27,services,100.00,APPROVED,Services of 100.00 EUR is within the 200 EUR limit.
+28,meal,40.00,REJECTED,Meal of 40.00 EUR is over the 30 EUR limit for meals without a client.
+29,other,45.00,MANUAL_REVIEW,The business purpose is not clear (the claim description is too vague and the document lists generic items without details). Reviewer should ask the employee what the expense was for.
+30,equipment,530.00,MANUAL_REVIEW,Equipment of 530.00 EUR is over 200 EUR. Reviewer should confirm the purchase was needed and pre-approved.
+31,services,35.00,APPROVED,Services of 35.00 EUR is within the 200 EUR limit.
+32,transport,12.00,APPROVED,Public transport with a clear business purpose is approved by policy. The claim is for a public bus ticket from Novi Sad to Belgrade for a client meeting.
+33,transport,12.00,REJECTED,"Taxi is reimbursed only for business, and this ride does not look like business. The taxi ride took place on Saturday at 03:10, making the claimed business purpose implausible."
+34,equipment,150.00,APPROVED,Equipment of 150.00 EUR is within the 200 EUR limit.
+35,software,-12.00,MANUAL_REVIEW,This is a credit note (refund of 12.00 EUR). Reviewer should check which original expense it reduces and adjust that reimbursement.
+36,services,120.00,APPROVED,Services of 120.00 EUR is within the 200 EUR limit.
+37,transport,59.90,APPROVED,Public transport with a clear business purpose is approved by policy. The claim is for a public train ticket for a client visit and matches the attached document.
+38,software,12.00,APPROVED,Software of 12.00 EUR is within the 200 EUR limit.
+39,transport,30.00,APPROVED,Public transport with a clear business purpose is approved by policy. The claim is for a monthly public transport pass matching the receipt.
+40,meal,6.00,APPROVED,Meal of 6.00 EUR is within the 30 EUR limit.
